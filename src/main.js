@@ -12,7 +12,7 @@ try {
 
 const scenes = [...document.querySelectorAll('.scene')];
 const wishes = {
-  happy: 'Chúc Huyền Trân ngày 20/10 <strong>ngập tràn hạnh phúc</strong>. Mong em luôn có thật nhiều lý do để mỉm cười, được làm những điều mình thích và được yêu thương theo cách em xứng đáng.',
+  happy: 'Chúc Yến Nhi ngày 20/10 <strong>ngập tràn hạnh phúc</strong>. Mong em luôn có thật nhiều lý do để mỉm cười, được làm những điều mình thích và được yêu thương theo cách em xứng đáng.',
   healthy: 'Chúc em luôn <strong>khỏe mạnh và đầy năng lượng</strong>. Nhớ ăn đúng bữa, ngủ đủ giấc và chăm sóc bản thân nhé. Với anh, em vui và khỏe là điều quý giá nhất.',
   peaceful: 'Chúc em có thật nhiều <strong>bình yên trong lòng</strong>. Những ngày mệt mỏi, em cứ nghỉ một chút, chẳng cần lúc nào cũng phải mạnh mẽ. Anh luôn sẵn lòng lắng nghe em.',
   cute: 'Chúc cô gái của anh luôn <strong>rạng rỡ theo cách riêng của em</strong>, tự tin với những điều mình chọn và giữ mãi nụ cười anh thương. Cảm ơn em vì đã có mặt trong cuộc đời anh. ♡',
@@ -304,7 +304,7 @@ envelopeButton.addEventListener('click', () => {
 });
 
 const confessions = [
-  'Huyền Trân à, chúc em 20/10 thật dịu dàng.',
+  'Yến Nhi à, chúc em 20/10 thật dịu dàng.',
   'Mong em luôn tự tin, rạng rỡ và bình yên.',
   'Cảm ơn em đã mang bao điều đẹp đẽ đến bên anh.',
   'Hôm nay và mỗi ngày, anh luôn thương em.',

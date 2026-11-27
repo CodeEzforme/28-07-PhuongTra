@@ -2,7 +2,7 @@ import './admin.css';
 import { defaults, validateConfig, bindSegment } from './music-config.js';
 
 const root = new URL('../', location.href);
-const apiRoot = 'https://api.github.com/repos/CodeEzforme/20-10-HuyenTran/contents/';
+const apiRoot = 'https://api.github.com/repos/CodeEzforme/20-10-YenNhi/contents/';
 const status = document.getElementById('status');
 const form = document.getElementById('music-form');
 const library = new Map([
