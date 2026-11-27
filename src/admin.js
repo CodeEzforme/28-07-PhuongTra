@@ -2,13 +2,13 @@ import './admin.css';
 import { defaults, validateConfig, bindSegment } from './music-config.js';
 
 const root = new URL('../', location.href);
-const apiRoot = 'https://api.github.com/repos/CodeEzforme/20-10-YenNhi/contents/';
+const apiRoot = 'https://api.github.com/repos/CodeEzforme/28-07-PhuongTra/contents/';
 const status = document.getElementById('status');
 const form = document.getElementById('music-form');
 const library = new Map([
   ['assets/anh-nang-cua-anh.mp3', 'Ánh Nắng Của Anh — Đức Phúc'],
   ['assets/letter-confession.mp3', 'Nhạc mở thư hiện tại'],
-  ['assets/october-opening.wav', 'Giai điệu không lời 20/10'],
+  ['assets/october-opening.wav', 'Giai điệu không lời tháng Mười'],
 ]);
 const states = {};
 let loadedSha;

@@ -12,7 +12,7 @@ try {
 
 const scenes = [...document.querySelectorAll('.scene')];
 const wishes = {
-  happy: 'Chúc Yến Nhi ngày 20/10 <strong>ngập tràn hạnh phúc</strong>. Mong em luôn có thật nhiều lý do để mỉm cười, được làm những điều mình thích và được yêu thương theo cách em xứng đáng.',
+  happy: 'Chúc Phương Trà sinh nhật <strong>ngập tràn hạnh phúc</strong>. Mong em luôn có thật nhiều lý do để mỉm cười, được làm những điều mình thích và được yêu thương theo cách em xứng đáng.',
   healthy: 'Chúc em luôn <strong>khỏe mạnh và đầy năng lượng</strong>. Nhớ ăn đúng bữa, ngủ đủ giấc và chăm sóc bản thân nhé. Với anh, em vui và khỏe là điều quý giá nhất.',
   peaceful: 'Chúc em có thật nhiều <strong>bình yên trong lòng</strong>. Những ngày mệt mỏi, em cứ nghỉ một chút, chẳng cần lúc nào cũng phải mạnh mẽ. Anh luôn sẵn lòng lắng nghe em.',
   cute: 'Chúc cô gái của anh luôn <strong>rạng rỡ theo cách riêng của em</strong>, tự tin với những điều mình chọn và giữ mãi nụ cười anh thương. Cảm ơn em vì đã có mặt trong cuộc đời anh. ♡',
@@ -168,7 +168,7 @@ function createAmbient() {
 
 function createDateReel() {
   const reel = document.getElementById('number-reel');
-  const numbers = [2, 4, 6, 8, 10, 12, 14, 16, 18, 20];
+  const numbers = [1, 4, 7, 10, 13, 16, 19, 22, 25, 28];
   reel.innerHTML = numbers.map((number) => `<span>${number}</span>`).join('');
 }
 
@@ -304,7 +304,7 @@ envelopeButton.addEventListener('click', () => {
 });
 
 const confessions = [
-  'Yến Nhi à, chúc em 20/10 thật dịu dàng.',
+  'Phương Trà à, chúc em sinh nhật thật dịu dàng.',
   'Mong em luôn tự tin, rạng rỡ và bình yên.',
   'Cảm ơn em đã mang bao điều đẹp đẽ đến bên anh.',
   'Hôm nay và mỗi ngày, anh luôn thương em.',
@@ -313,7 +313,7 @@ const confessions = [
 function createMatrixRain() {
   const rain = document.getElementById('matrix-rain');
   rain.innerHTML = '';
-  const glyphs = 'ANHYÊUEM♡2010';
+  const glyphs = 'ANHYÊUEM♡2807';
   for (let i = 0; i < 34; i += 1) {
     const column = document.createElement('span');
     column.textContent = Array.from({ length: 18 }, () => glyphs[Math.floor(Math.random() * glyphs.length)]).join('\n');
